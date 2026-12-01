@@ -34,10 +34,10 @@
       <rect x="16" y="138" width="928" height="42" rx="8" fill="#161b22"/>
       <text x="32" y="155" class="name">iiwiiInsider</text>
     </a>
-    <a href="https://github.com/iiwiiInsider/iiwiiInsider/commit/3bb3b50e077b9cfdcfa5d18f96375ea1334b9c5b">
-      <text x="32" y="172" class="detail">3bb3b50 chore: refresh profile activity</text>
+    <a href="https://github.com/iiwiiInsider/iiwiiInsider/commit/426043e6d8bf1ffa50512105e7f63b886449f320">
+      <text x="32" y="172" class="detail">426043e chore: refresh profile activity</text>
     </a>
-    <text x="604" y="164" class="detail">2026-11-29</text>
+    <text x="604" y="164" class="detail">2026-11-30</text>
     <circle cx="790" cy="159" r="5" fill="#d29922" class="status-dot"/>
     <a href="https://github.com/iiwiiInsider/iiwiiInsider/actions">
       <text x="804" y="164" class="status" fill="#d29922">IN PROGRESS</text>
@@ -262,10 +262,10 @@
       <rect x="16" y="1050" width="928" height="42" rx="8" fill="#161b22"/>
       <text x="32" y="1067" class="name">Scheduled_Py_Scripts</text>
     </a>
-    <a href="https://github.com/iiwiiInsider/Scheduled_Py_Scripts/commit/7eb3376377fa04d8d9b472a6079437497285bca8">
-      <text x="32" y="1084" class="detail">7eb3376 Update birthdays.csv</text>
+    <a href="https://github.com/iiwiiInsider/Scheduled_Py_Scripts/commit/7e66f08fe4136af84d4d358358b36a6c7cad5d22">
+      <text x="32" y="1084" class="detail">7e66f08 Update Jarod&apos;s email address in birthdays...</text>
     </a>
-    <text x="604" y="1076" class="detail">2026-09-21</text>
+    <text x="604" y="1076" class="detail">2026-11-30</text>
     <circle cx="790" cy="1071" r="5" fill="#3fb950" class="status-dot"/>
     <a href="https://github.com/iiwiiInsider/Scheduled_Py_Scripts/actions">
       <text x="804" y="1076" class="status" fill="#3fb950">SUCCESS</text>
