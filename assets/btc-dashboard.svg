@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="248" viewBox="0 0 960 248" role="img" aria-labelledby="title description">
   <title id="title">Bitcoin daily open, close, and latest news</title>
-  <desc id="description">BTC/USD completed daily candle for 2026-12-01: open $59,538.00, close $59,636.30. Latest article: BTC price news: Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound - CoinDesk</desc>
+  <desc id="description">BTC/USD completed daily candle for 2026-12-02: open $59,636.30, close $58,865.80. Latest article: Bitcoin made more gains on days when Nasdaq-100 remained flat — Bitwise - www.tmgm.com</desc>
   <style>
     text { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
     .heading { fill: #f0f6fc; font-size: 17px; font-weight: 700; }
@@ -16,17 +16,17 @@
   <circle cx="57" cy="103" r="25" fill="#f7931a"/>
   <text x="57" y="112" class="coin-mark" text-anchor="middle">₿</text>
   <text x="96" y="94" class="label">LAST COMPLETED UTC CANDLE</text>
-  <text x="96" y="116" class="muted">2026-12-01 · Kraken BTC/USD daily candle</text>
+  <text x="96" y="116" class="muted">2026-12-02 · Kraken BTC/USD daily candle</text>
   <a href="https://github.com/iiwiiInsider/Bitcoin_Price_And_News_Notifiyer">
     <text x="96" y="136" class="muted">BTC monitor: Bitcoin Price &amp; News Notifier ↗</text>
   </a>
   <text x="32" y="164" class="label">OPEN</text>
-  <text x="32" y="194" class="price">$59,538.00</text>
+  <text x="32" y="194" class="price">$59,636.30</text>
   <text x="252" y="164" class="label">CLOSE</text>
-  <text x="252" y="194" class="price">$59,636.30</text>
+  <text x="252" y="194" class="price">$58,865.80</text>
   <rect x="475" y="54" width="461" height="166" rx="10" fill="#161b22" stroke="#30363d"/>
   <text x="500" y="82" class="label">LATEST BITCOIN NEWS</text>
-  <a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxPLUl6dGRKc0o0cUdOcnJUdWlIZ0ltWkxQWG84aWdWckV2WVJpY053OW9PNnRzbE94MFhBaU52X3JPcHZxM3dXWUJGWElwb21QVGNja0ExZUQ0Q2Jjc2REYXZraEdCM3JlZ0lnY0hUdnFuelJ5NlU4QXNLMkVkVjEycGc4ZnVKd0x4blF5a3c5NU5aZFpUTTF6SGFWVnpmWV9BZTdJMXZIcy1fSlpxYk5pbDFZZEVudEt1YUE?oc=5"><text x="500" y="142" class="news-title">BTC price news: Bitcoin whipsaws around $60,000 as</text><text x="500" y="162" class="news-title">Nvidia scrutiny stalls the AI rebound - CoinDesk</text></a>
-  <text x="500" y="190" class="muted">CoinDesk · 2026-12-02 04:49 UTC</text>
+  <a href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSHJYREY0cjJ5VzdReWpJX3E4X2d1bGNJcmIycU10c3BoMkpEd3NHejltejQ4RXFZSTFQN0twZ0E4YlJ1T2hYcW9hRVhPU0NReC02V2laWEVEajFGekgtdXlHbk9VU05MSTJ0QmxjMGMtQW9udXlGX1ZEUE9FXy15bnJWSnVwOW8zeFM2R2VGOFJuUWg2ZTVtYkl4QW13bDhvQzNyRERtd2pCa3k4N18yV01VNmd0VDVVb0pwbHowdnhDaEh3bTVJNV9EZzgweW5GckxpNQ?oc=5"><text x="500" y="142" class="news-title">Bitcoin made more gains on days when Nasdaq-100</text><text x="500" y="162" class="news-title">remained flat — Bitwise - www.tmgm.com</text></a>
+  <text x="500" y="190" class="muted">www.tmgm.com · 2026-12-03 05:19 UTC</text>
   <text x="500" y="207" class="muted">Feed used by the BTC monitor</text>
 </svg>
