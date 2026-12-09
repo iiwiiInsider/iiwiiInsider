@@ -34,10 +34,10 @@
       <rect x="16" y="138" width="928" height="42" rx="8" fill="#161b22"/>
       <text x="32" y="155" class="name">iiwiiInsider</text>
     </a>
-    <a href="https://github.com/iiwiiInsider/iiwiiInsider/commit/88fb0a783ec0dd1472a81c2aa216070522154cf1">
-      <text x="32" y="172" class="detail">88fb0a7 chore: refresh profile activity</text>
+    <a href="https://github.com/iiwiiInsider/iiwiiInsider/commit/7dfee88541274db918c53a96b30ff5b346bb730c">
+      <text x="32" y="172" class="detail">7dfee88 chore: refresh profile activity</text>
     </a>
-    <text x="604" y="164" class="detail">2026-12-07</text>
+    <text x="604" y="164" class="detail">2026-12-08</text>
     <circle cx="790" cy="159" r="5" fill="#d29922" class="status-dot"/>
     <a href="https://github.com/iiwiiInsider/iiwiiInsider/actions">
       <text x="804" y="164" class="status" fill="#d29922">IN PROGRESS</text>
@@ -218,9 +218,9 @@
       <text x="32" y="892" class="detail">68c6b8b Add File changes into MAin files.</text>
     </a>
     <text x="604" y="884" class="detail">2026-08-03</text>
-    <circle cx="790" cy="879" r="5" fill="#f85149" class="status-dot"/>
+    <circle cx="790" cy="879" r="5" fill="#3fb950" class="status-dot"/>
     <a href="https://github.com/iiwiiInsider/Face_ID_Saas_Authentication/actions">
-      <text x="804" y="884" class="status" fill="#f85149">FAILURE</text>
+      <text x="804" y="884" class="status" fill="#3fb950">SUCCESS</text>
     </a>
     <a href="https://github.com/iiwiiInsider/Chess_Move_Guide">
       <rect x="16" y="906" width="928" height="42" rx="8" fill="#161b22"/>
