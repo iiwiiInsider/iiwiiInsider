@@ -34,10 +34,10 @@
       <rect x="16" y="138" width="928" height="42" rx="8" fill="#161b22"/>
       <text x="32" y="155" class="name">iiwiiInsider</text>
     </a>
-    <a href="https://github.com/iiwiiInsider/iiwiiInsider/commit/7dfee88541274db918c53a96b30ff5b346bb730c">
-      <text x="32" y="172" class="detail">7dfee88 chore: refresh profile activity</text>
+    <a href="https://github.com/iiwiiInsider/iiwiiInsider/commit/427a043324202e987f7d3b08a4c0b7c595cf3e5e">
+      <text x="32" y="172" class="detail">427a043 chore: refresh profile activity</text>
     </a>
-    <text x="604" y="164" class="detail">2026-12-08</text>
+    <text x="604" y="164" class="detail">2026-12-09</text>
     <circle cx="790" cy="159" r="5" fill="#d29922" class="status-dot"/>
     <a href="https://github.com/iiwiiInsider/iiwiiInsider/actions">
       <text x="804" y="164" class="status" fill="#d29922">IN PROGRESS</text>
@@ -70,10 +70,10 @@
       <rect x="16" y="282" width="928" height="42" rx="8" fill="#161b22"/>
       <text x="32" y="299" class="name">Hard_Drive_Metadata_Read_Tinkering</text>
     </a>
-    <a href="https://github.com/iiwiiInsider/Hard_Drive_Metadata_Read_Tinkering/commit/e84517b3ed2137c9f21b2b6261f41a6d72affba1">
-      <text x="32" y="316" class="detail">e84517b YML Modified.</text>
+    <a href="https://github.com/iiwiiInsider/Hard_Drive_Metadata_Read_Tinkering/commit/ab58aac5b84a244ceecf1e5298f84bd82dc6004d">
+      <text x="32" y="316" class="detail">ab58aac State update.</text>
     </a>
-    <text x="604" y="308" class="detail">2026-07-22</text>
+    <text x="604" y="308" class="detail">2026-12-09</text>
     <circle cx="790" cy="303" r="5" fill="#3fb950" class="status-dot"/>
     <a href="https://github.com/iiwiiInsider/Hard_Drive_Metadata_Read_Tinkering/actions">
       <text x="804" y="308" class="status" fill="#3fb950">SUCCESS</text>
