@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="248" viewBox="0 0 960 248" role="img" aria-labelledby="title description">
   <title id="title">Bitcoin daily open, close, and latest news</title>
-  <desc id="description">BTC/USD completed daily candle for 2026-12-16: open $44,238.70, close $43,980.80. Latest article: Eric Trump Likens His Approach to Elon Musk’s, Shrugs Off American Bitcoin’s Nearly $1 Billion Wipeout - Benzinga</desc>
+  <desc id="description">BTC/USD completed daily candle for 2026-12-17: open $43,980.90, close $44,774.60. Latest article: Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback - The Block</desc>
   <style>
     text { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
     .heading { fill: #f0f6fc; font-size: 17px; font-weight: 700; }
@@ -16,17 +16,17 @@
   <circle cx="57" cy="103" r="25" fill="#f7931a"/>
   <text x="57" y="112" class="coin-mark" text-anchor="middle">₿</text>
   <text x="96" y="94" class="label">LAST COMPLETED UTC CANDLE</text>
-  <text x="96" y="116" class="muted">2026-12-16 · Kraken BTC/USD daily candle</text>
+  <text x="96" y="116" class="muted">2026-12-17 · Kraken BTC/USD daily candle</text>
   <a href="https://github.com/iiwiiInsider/Bitcoin_Price_And_News_Notifiyer">
     <text x="96" y="136" class="muted">BTC monitor: Bitcoin Price &amp; News Notifier ↗</text>
   </a>
   <text x="32" y="164" class="label">OPEN</text>
-  <text x="32" y="194" class="price">$44,238.70</text>
+  <text x="32" y="194" class="price">$43,980.90</text>
   <text x="252" y="164" class="label">CLOSE</text>
-  <text x="252" y="194" class="price">$43,980.80</text>
+  <text x="252" y="194" class="price">$44,774.60</text>
   <rect x="475" y="54" width="461" height="166" rx="10" fill="#161b22" stroke="#30363d"/>
   <text x="500" y="82" class="label">LATEST BITCOIN NEWS</text>
-  <a href="https://news.google.com/rss/articles/CBMi6wFBVV95cUxQcFRGZmpNNlVzanp4ZmRqdFg0Zld5WS1Fa1NjSHg2aXRUNkMwUlFnQXQwLWxOQlY1OHpWZWVvYXlJY1RxaVowY0xTQWFRWkdPazBRcWNxSUFCb2VscXZFdVdOX0pNZmQtamd6eHoxcGxtWEVYQWF2ZURZWGpLWEt2OUJ6cEhTTUhzOXY4WGVwU2l4Q05oZElLeGhCYU9Oa0RlMk5GLUJzZThtcUhWQzhZOWJ2MXc3NTNPRXpSaW1VTnJqdElVX29NQkFEdFBxdmF1aW84SkUwQXJXR2ZUdGhDc3g5ZGI5S3V6RHpz?oc=5"><text x="500" y="142" class="news-title">Eric Trump Likens His Approach to Elon Musk’s,</text><text x="500" y="162" class="news-title">Shrugs Off American Bitcoin’s Nearly $1 Billion...</text></a>
-  <text x="500" y="190" class="muted">Benzinga · 2026-12-17 04:38 UTC</text>
+  <a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxOOXdwTm9JdWlucUQwbVJwS2dRbTRPaFkwQy13LTJiQk1uMEtkZVY1RnJSb0t0d3hIRUktX1FKVXBFb295Y2dJWkx0U0lJVHJlVmhRb1lvZWUxRnlmTkR5NzlYSXY0bk8wdVV4M1gydE8wSEFkNk1mbmlBRVdUX1hVMC0tNENTNnE0REZGY1lubkZTTU1WOHpiejkzVWlKLVZQaTBjOE9wVWZHM0twRHJSMkNUaw?oc=5"><text x="500" y="142" class="news-title">Bitcoin developers publish revised ‘Waystone’</text><text x="500" y="162" class="news-title">quantum upgrade proposal following community...</text></a>
+  <text x="500" y="190" class="muted">The Block · 2026-12-18 04:44 UTC</text>
   <text x="500" y="207" class="muted">Feed used by the BTC monitor</text>
 </svg>
