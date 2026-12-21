@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="248" viewBox="0 0 960 248" role="img" aria-labelledby="title description">
   <title id="title">Bitcoin daily open, close, and latest news</title>
-  <desc id="description">BTC/USD completed daily candle for 2026-12-19: open $45,700.10, close $47,040.60. Latest article: Bitcoin’s 10 Biggest Headwinds and Tailwinds Heading Into 2027 - Bitcoin News</desc>
+  <desc id="description">BTC/USD completed daily candle for 2026-12-20: open $47,040.60, close $46,404.90. Latest article: Bitcoin&apos;s quantum-exposed supply falls by 1.56 million BTC in a month - CoinDesk</desc>
   <style>
     text { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
     .heading { fill: #f0f6fc; font-size: 17px; font-weight: 700; }
@@ -16,17 +16,17 @@
   <circle cx="57" cy="103" r="25" fill="#f7931a"/>
   <text x="57" y="112" class="coin-mark" text-anchor="middle">₿</text>
   <text x="96" y="94" class="label">LAST COMPLETED UTC CANDLE</text>
-  <text x="96" y="116" class="muted">2026-12-19 · Kraken BTC/USD daily candle</text>
+  <text x="96" y="116" class="muted">2026-12-20 · Kraken BTC/USD daily candle</text>
   <a href="https://github.com/iiwiiInsider/Bitcoin_Price_And_News_Notifiyer">
     <text x="96" y="136" class="muted">BTC monitor: Bitcoin Price &amp; News Notifier ↗</text>
   </a>
   <text x="32" y="164" class="label">OPEN</text>
-  <text x="32" y="194" class="price">$45,700.10</text>
+  <text x="32" y="194" class="price">$47,040.60</text>
   <text x="252" y="164" class="label">CLOSE</text>
-  <text x="252" y="194" class="price">$47,040.60</text>
+  <text x="252" y="194" class="price">$46,404.90</text>
   <rect x="475" y="54" width="461" height="166" rx="10" fill="#161b22" stroke="#30363d"/>
   <text x="500" y="82" class="label">LATEST BITCOIN NEWS</text>
-  <a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxQY1BSQ2JGTkdRMk1wTTRMdE9zVXlEbHF0VUdMc2V6T1J1UVhJem8tN1c4aFBBbldwZWF5a2pVSzg4dVktNnkxVmdUNGlob0w3dm03YkRMLXZmRGN0Z0xTQ2Nfb0x6RmtaYzNpWmQ2c0M5MW9uU3JtakdqYTNRNUxfWVVZa3VFZk1NTUZJeDBJZ0JsX0thWHA1OXBaTjA?oc=5"><text x="500" y="142" class="news-title">Bitcoin’s 10 Biggest Headwinds and Tailwinds Heading</text><text x="500" y="162" class="news-title">Into 2027 - Bitcoin News</text></a>
-  <text x="500" y="190" class="muted">Bitcoin News · 2026-12-20 03:30 UTC</text>
+  <a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxQeVhLaVJVMjd2OWFLdGtMTU12d1RxM1hZRVZJWVh0QldPcV9RREpKRmF5cHJqRVMyeElXclJ2S0M0UkcyWlFMZE8xVzVyd2JkcnVuck1jNGVYZFRndTJ1T2RuS3dZV1psNERBZ1J1WmVNMzg5VzV3YkROVWtKcjJwcUlHYTMxLVVTYmVzOGk1Z0tzODZORzl1TnJfRjM0UUw2WElKc1lyVkRQbnYtc0luNkxyWQ?oc=5"><text x="500" y="142" class="news-title">Bitcoin&apos;s quantum-exposed supply falls by 1.56</text><text x="500" y="162" class="news-title">million BTC in a month - CoinDesk</text></a>
+  <text x="500" y="190" class="muted">CoinDesk · 2026-12-21 05:16 UTC</text>
   <text x="500" y="207" class="muted">Feed used by the BTC monitor</text>
 </svg>
