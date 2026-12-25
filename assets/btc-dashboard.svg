@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="248" viewBox="0 0 960 248" role="img" aria-labelledby="title description">
   <title id="title">Bitcoin daily open, close, and latest news</title>
-  <desc id="description">BTC/USD completed daily candle for 2026-12-23: open $47,961.00, close $47,004.60. Latest article: China Moves to Expand Bitcoin Mining Ban to Hardware Manufacturers - Bitcoin News</desc>
+  <desc id="description">BTC/USD completed daily candle for 2026-12-24: open $47,004.60, close $49,183.00. Latest article: Why Is Bitcoin Going Up? ETF Inflows and 3.6% Rebound - Bitcoin Foundation</desc>
   <style>
     text { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
     .heading { fill: #f0f6fc; font-size: 17px; font-weight: 700; }
@@ -16,17 +16,17 @@
   <circle cx="57" cy="103" r="25" fill="#f7931a"/>
   <text x="57" y="112" class="coin-mark" text-anchor="middle">₿</text>
   <text x="96" y="94" class="label">LAST COMPLETED UTC CANDLE</text>
-  <text x="96" y="116" class="muted">2026-12-23 · Kraken BTC/USD daily candle</text>
+  <text x="96" y="116" class="muted">2026-12-24 · Kraken BTC/USD daily candle</text>
   <a href="https://github.com/iiwiiInsider/Bitcoin_Price_And_News_Notifiyer">
     <text x="96" y="136" class="muted">BTC monitor: Bitcoin Price &amp; News Notifier ↗</text>
   </a>
   <text x="32" y="164" class="label">OPEN</text>
-  <text x="32" y="194" class="price">$47,961.00</text>
+  <text x="32" y="194" class="price">$47,004.60</text>
   <text x="252" y="164" class="label">CLOSE</text>
-  <text x="252" y="194" class="price">$47,004.60</text>
+  <text x="252" y="194" class="price">$49,183.00</text>
   <rect x="475" y="54" width="461" height="166" rx="10" fill="#161b22" stroke="#30363d"/>
   <text x="500" y="82" class="label">LATEST BITCOIN NEWS</text>
-  <a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxNcmVaSS0tOXNrbkIwQkNJS1d6Si0zNHVrMnJDWjhYZ2dKTmFlNmdsb3drM3lIOEFEWEc3M19Ea1JSR0RPYnZFZW9NTEM3a1o4dlYxWWlCVVlSTWJidUpZb2pPWlNZM084WVpyVGs5NHJjOVFhRDgwVHdBMzBxVXp1d3JYZ0ROZEw2V1pWX0pFLXN3cW1YNkpmQg?oc=5"><text x="500" y="142" class="news-title">China Moves to Expand Bitcoin Mining Ban to Hardware</text><text x="500" y="162" class="news-title">Manufacturers - Bitcoin News</text></a>
-  <text x="500" y="190" class="muted">Bitcoin News · 2026-12-24 04:00 UTC</text>
+  <a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxPRkFScFNpS3c5Tjh2QjVsSnJDRmpIZ2F5Z3ZxeVRtRkVzcU1YWlgxSzJKY1NrQmlJNDRtUVZ6eEFFamJteDNBYVpESU9qdERBS29Nd08tcTFTelkzcHl1UWZ3NWxONnVFX3NSdmE1YzQtV09XSUlTdmc0eTdiTVY4Y1lQTHFERER4VklLeG41MmxJMENha0xYRTlEcFd6al9VT2hQeEY2OEhKbzRkalY5aG1OMkxDSjZCVXFyQ24ybWdzMjVPR0s0?oc=5"><text x="500" y="142" class="news-title">Why Is Bitcoin Going Up? ETF Inflows and 3.6%</text><text x="500" y="162" class="news-title">Rebound - Bitcoin Foundation</text></a>
+  <text x="500" y="190" class="muted">Bitcoin Foundation · 2026-12-25 08:13 UTC</text>
   <text x="500" y="207" class="muted">Feed used by the BTC monitor</text>
 </svg>
