@@ -34,10 +34,10 @@
       <rect x="16" y="138" width="928" height="42" rx="8" fill="#161b22"/>
       <text x="32" y="155" class="name">iiwiiInsider</text>
     </a>
-    <a href="https://github.com/iiwiiInsider/iiwiiInsider/commit/16779c7649cb60fc64d41c0737bb312b80c38415">
-      <text x="32" y="172" class="detail">16779c7 chore: refresh profile activity</text>
+    <a href="https://github.com/iiwiiInsider/iiwiiInsider/commit/cccdd67d71b0551441f69a85b65025d0467d118e">
+      <text x="32" y="172" class="detail">cccdd67 chore: refresh profile activity</text>
     </a>
-    <text x="604" y="164" class="detail">2026-12-26</text>
+    <text x="604" y="164" class="detail">2026-12-27</text>
     <circle cx="790" cy="159" r="5" fill="#d29922" class="status-dot"/>
     <a href="https://github.com/iiwiiInsider/iiwiiInsider/actions">
       <text x="804" y="164" class="status" fill="#d29922">IN PROGRESS</text>
