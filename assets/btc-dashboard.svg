@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="248" viewBox="0 0 960 248" role="img" aria-labelledby="title description">
   <title id="title">Bitcoin daily open, close, and latest news</title>
-  <desc id="description">BTC/USD completed daily candle for 2026-12-29: open $48,968.40, close $48,023.00. Latest article: Bitcoin heads for worst year since FTX collapse over encryption fears - Financial Times</desc>
+  <desc id="description">BTC/USD completed daily candle for 2026-12-30: open $48,023.00, close $49,944.10. Latest article: Bitcoin Jumps 7% as Ether Keeps Pace in Year-End Rally - The Defiant</desc>
   <style>
     text { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
     .heading { fill: #f0f6fc; font-size: 17px; font-weight: 700; }
@@ -16,17 +16,17 @@
   <circle cx="57" cy="103" r="25" fill="#f7931a"/>
   <text x="57" y="112" class="coin-mark" text-anchor="middle">₿</text>
   <text x="96" y="94" class="label">LAST COMPLETED UTC CANDLE</text>
-  <text x="96" y="116" class="muted">2026-12-29 · Kraken BTC/USD daily candle</text>
+  <text x="96" y="116" class="muted">2026-12-30 · Kraken BTC/USD daily candle</text>
   <a href="https://github.com/iiwiiInsider/Bitcoin_Price_And_News_Notifiyer">
     <text x="96" y="136" class="muted">BTC monitor: Bitcoin Price &amp; News Notifier ↗</text>
   </a>
   <text x="32" y="164" class="label">OPEN</text>
-  <text x="32" y="194" class="price">$48,968.40</text>
+  <text x="32" y="194" class="price">$48,023.00</text>
   <text x="252" y="164" class="label">CLOSE</text>
-  <text x="252" y="194" class="price">$48,023.00</text>
+  <text x="252" y="194" class="price">$49,944.10</text>
   <rect x="475" y="54" width="461" height="166" rx="10" fill="#161b22" stroke="#30363d"/>
   <text x="500" y="82" class="label">LATEST BITCOIN NEWS</text>
-  <a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNYWZZNmFZUDBmNVdLb2NfY0VDbmtYb2RZeGNYVmpDaEJzTjZyTGNaQzJ0NDNQbHZ0VUFrRldVM0g5TlFfUjhXam10RmRJYTZVR0NqV2tSekZXQTVPSkc3dmFQejF4Y1gyd3Fqdl9iZVNtOTVucTdZbWVIVHhlREdYbDA2emQ?oc=5"><text x="500" y="142" class="news-title">Bitcoin heads for worst year since FTX collapse over</text><text x="500" y="162" class="news-title">encryption fears - Financial Times</text></a>
-  <text x="500" y="190" class="muted">Financial Times · 2026-12-30 05:02 UTC</text>
+  <a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxNZzJ3b2hiTF84ZmlFbDFvanNIRVlhR2FXLWJubUZoTHhBeVRzcW1neVI0d2QtUlVDa1dhb1J0SC16WDlVeUx0WnliLTYzbnJzY1l2Nk5rcXpBRDJfbkRNUUNDb0xVS2h0ZVNLbkg4TGFxOTI1eEZCckhuaGU4amlncm05RGhjekZ3OHBQenRJRmtqQQ?oc=5"><text x="500" y="142" class="news-title">Bitcoin Jumps 7% as Ether Keeps Pace in Year-End</text><text x="500" y="162" class="news-title">Rally - The Defiant</text></a>
+  <text x="500" y="190" class="muted">The Defiant · 2026-12-31 05:11 UTC</text>
   <text x="500" y="207" class="muted">Feed used by the BTC monitor</text>
 </svg>
